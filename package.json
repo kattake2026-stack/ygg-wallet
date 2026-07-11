@@ -1,0 +1,43 @@
+{
+  "name": "ygg-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node -r ./scripts/set-tls-dev.cjs node_modules/next/dist/bin/next dev",
+    "dev:clean": "node scripts/dev-clean.cjs",
+    "clean": "node scripts/clean-next.cjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed:auth": "tsx scripts/seed-auth-users.ts",
+    "seed:received-endorse": "tsx scripts/seed-received-endorse.ts",
+    "seed:enterprise-candidates": "tsx scripts/seed-enterprise-candidates.ts",
+    "seed:university-demo": "tsx scripts/seed-university-demo.ts",
+    "seed:hr-link-demo": "tsx scripts/seed-hr-link-demo.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "@types/bcryptjs": "^2.4.6",
+    "bcryptjs": "^3.0.3",
+    "date-fns": "^4.4.0",
+    "jose": "^6.2.3",
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18",
+    "ws": "^8.21.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/ws": "^8.18.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5"
+  }
+}
